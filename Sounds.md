@@ -1,0 +1,39 @@
+If you want to add sound to your game I recommend downloading the fixed version of the Sound Sample [here](https://github.com/Zal0/GBSoundDemo)
+
+![scr1](https://github.com/Zal0/GBSoundDemo/blob/master/screenshots/bgb00011.png?raw=true) ![scr2](https://github.com/Zal0/GBSoundDemo/blob/master/screenshots/bgb00012.png?raw=true) ![scr3](https://github.com/Zal0/GBSoundDemo/blob/master/screenshots/bgb00013.png?raw=true) ![scr4](https://github.com/Zal0/GBSoundDemo/blob/master/screenshots/bgb00014.png?raw=true) ![scr5](https://github.com/Zal0/GBSoundDemo/blob/master/screenshots/bgb00015.png?raw=true)
+
+Pressing select + A will output the current register values, then you just need to call PlayFx with the values you see there. For example you can add this sound when the enemy changes its direction on **SpriteEnemy.c**
+```
+void Update_SPRITE_ENEMY() {
+	struct EnemyInfo* data = THIS->custom_data;
+	if(TranslateSprite(THIS, 0, data->vy << delta_time)) {
+		data->vy = -data->vy;
+		PlayFx(CHANNEL_4, 4, 0x0c, 0x41, 0x30, 0xc0);
+	}
+}
+```
+and this one when an enemy kills the player on **SpritePlayer.c**
+```
+void Update_SPRITE_PLAYER() {
+	...
+	SPRITEMANAGER_ITERATE(i, spr) {
+		if(spr->type == SPRITE_ENEMY) {
+			if(CheckCollision(THIS, spr)) {
+				PlayFx(CHANNEL_1, 10, 0x4f, 0xc7, 0xf3, 0x73, 0x86);
+				SetState(STATE_GAME);
+			}
+		}
+	}
+	...
+}
+```
+rememeber to include **Sound.h** in both files
+
+If you are playing an fx at the same time the music is playing and the music is using that channel then you need to mute it for a moment (the second parameter in PlayFx is the number of frames you want that music channel to be muted)
+
+If you don't have music on your game then you need to init register 5 (take a look [here](http://gbdev.gg8.se/wiki/articles/Sound_tutorial)). Usually this setup will work for you
+```
+	NR52_REG = 0x80; //Enables sound, you should always setup this first
+	NR51_REG = 0xFF; //Enables all channels (left and right)
+	NR50_REG = 0x77; //Max volume
+```
