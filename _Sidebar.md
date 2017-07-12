@@ -1,5 +1,5 @@
-1. [Features](#features)
- 2. [Installation](#installation)
+ 1. [Features](#features)
+ 2. [Installation](https://github.com/Zal0/ZGB/wiki/Installation)
  3. [States and Sprites](#states-and-sprites)
  4. [Resource Guidelines](#resource-guidelines)
  5. [Banks](#banks)
