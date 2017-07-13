@@ -2,7 +2,7 @@ If you want to add sound to your game I recommend downloading the fixed version 
 
 ![scr1](https://github.com/Zal0/GBSoundDemo/blob/master/screenshots/bgb00011.png?raw=true) ![scr2](https://github.com/Zal0/GBSoundDemo/blob/master/screenshots/bgb00012.png?raw=true) ![scr3](https://github.com/Zal0/GBSoundDemo/blob/master/screenshots/bgb00013.png?raw=true) ![scr4](https://github.com/Zal0/GBSoundDemo/blob/master/screenshots/bgb00014.png?raw=true) ![scr5](https://github.com/Zal0/GBSoundDemo/blob/master/screenshots/bgb00015.png?raw=true)
 
-Pressing select + A will output the current register values, then you just need to call PlayFx with the values you see there. For example you can add this sound when the enemy changes its direction on **SpriteEnemy.c**
+Pressing A + select will output the current register values, then you just need to call PlayFx with the values you see there. For example you can add this sound when the enemy changes its direction on **SpriteEnemy.c**
 ```
 void Update_SPRITE_ENEMY() {
 	struct EnemyInfo* data = THIS->custom_data;
