@@ -82,7 +82,7 @@ struct EnemyInfo {
 };
 
 void Start_SPRITE_ENEMY() {
-	struct EnemyInfo* data = THIS->custom_data;
+	struct EnemyInfo* data = (struct EnemyInfo*)THIS->custom_data;
 	data->vy = 1;
 }
 
