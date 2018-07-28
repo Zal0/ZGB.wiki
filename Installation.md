@@ -10,11 +10,11 @@ Create a folder env/ inside the root of ZGB and uncompress the package inside (i
 
 Create the next environment vars
 ------------------------------------
- - ZGB_PATH: pointing to the common folder of ZGB eg: c:\ZGB\common
+ - **ZGB_PATH**: pointing to the common folder of ZGB eg: c:\ZGB\common
 
 [This might help you](https://www.computerhope.com/issues/ch000549.htm)
 
 Visual Studio (optional)
 ------------------------------------
-The ZGB-template already includes a solution customized for visual studio
+The [ZGB-template](https://github.com/Zal0/ZGB-template) already includes a solution customized for visual studio
  - [***Microsoft Visual Studio Community Edition***](https://www.visualstudio.com/downloads/)
