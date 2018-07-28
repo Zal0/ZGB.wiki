@@ -1,6 +1,3 @@
-Manually downloading the env package
-------------------------------------------------------------------------
-
 This is the list of programs and libraries contained inside the [env](https://drive.google.com/open?id=1TLg52uO_Xr6B2hg1aClEbLIIlEixpjUT) package 
  - gbdk [***2.95-3***](https://sourceforge.net/projects/gbdk/files/gbdk-win32/2.95-3/) 
  - [***msys***](https://sourceforge.net/projects/mingw-w64/files/External%20binary%20packages%20%28Win64%20hosted%29/MSYS%20%2832-bit%29/MSYS-20111123.zip/download)
