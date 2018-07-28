@@ -6,7 +6,7 @@ Download the next programs
 
 Install the env package
 ------------------------------------------------------------------------
-Create a folder env/ inside the root of ZGB and uncompress the package inside (it is already added to the .gitignore)
+Create a folder named **env/** inside the root of ZGB and uncompress the package inside (it is already added to the .gitignore)
 
 Create the next environment vars
 ------------------------------------
