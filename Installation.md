@@ -14,7 +14,7 @@ Like this:
 
 Create the next environment vars
 ------------------------------------
- - **ZGB_PATH**: pointing to the common folder of ZGB eg: c:/ZGB/common 
+ - **ZGB_PATH** pointing to the common folder of ZGB eg: c:/ZGB/common 
 
 [This might help you](https://www.computerhope.com/issues/ch000549.htm)
 
