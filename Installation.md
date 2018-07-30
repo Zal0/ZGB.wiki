@@ -10,7 +10,7 @@ Create a folder named **env/** inside the root of ZGB and uncompress the package
 
 Create the next environment vars
 ------------------------------------
- - **ZGB_PATH**: pointing to the common folder of ZGB eg: c:/ZGB/common (make sure you use common slashes(**/**) instead of backslashes(**\\**)!!)
+ - **ZGB_PATH**: pointing to the common folder of ZGB eg: c:/ZGB/common 
 
 [This might help you](https://www.computerhope.com/issues/ch000549.htm)
 
