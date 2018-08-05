@@ -8,10 +8,10 @@ If everything goes ok **BGB** will be automatically launched after the build and
 
 The template contains the minimum files required for making a build:
 
- - **ZGBMain_Init**: The Main file for your project, all states an sprites declarations must be done in this file
- - **ZGBMain**: This containts the default method for replacing tiles when adding them to the map
- - **SpritePlayer**: this is the code of the Game Boy Sprite that you see on the screen. It does nothing, but has all the required methods
- - **StateGame**: the current State that makes a basic initialization:
+ - **ZGBMain.h**: The Main file for your project, all states an sprites declarations must be done in this file
+ - **ZGBMain.c**: This containts the default method for replacing tiles when adding them to the map, and the initial state that should be launched
+ - **SpritePlayer.c**: this is the code of the Game Boy Sprite that you see on the screen. It does nothing, but has all the required methods
+ - **StateGame.c**: the current State that makes a basic initialization:
 	 - Loads all sprites graphics into memory
 	 - Creates an sprite of type SPRITE_PLAYER and sets it as the scroll camera
 	 - Loads all tile graphics into memory
