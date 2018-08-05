@@ -1,13 +1,13 @@
 Let's make our Sprite animate when walking
 
- - Open the file **player.bgr** with **Game Boy Tile Designer** (you should associate the extension *.gbr to be always opened whit this program if you haven't done it yet)
+ - Open the file **player.gbr** with **Game Boy Tile Designer** (you should associate the extension *.gbr to be always opened whit this program if you haven't done it yet)
  - Change the aspect of the Sprite by a boy and add a couple of frames for the walking animation. Something like this 
 ![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/master/doc%20files/2-anim.PNG)
  - Now go to File->Export To... and Update the **number of frames** (From 0 to 2) and after that Save your file
  - If you Build your the project now you should see the new Sprite instead of the Game Boy
- - In **ZGBMain_Init.c** we need to update the number of frames of our sprite, the last parameter of **INIT_SPRITE** does exactly that: 
+ - In **ZGBMain.h** we need to update the number of frames of our sprite, the last parameter of **_SPRITE_DMG** does exactly that: 
 ```
-INIT_SPRITE(SPRITE_PLAYER, player, 3, FRAME_16x16, 3);
+_SPRITE_DMG(SPRITE_PLAYER, player, 3, FRAME_16x16, 3);
 ```
  - Animations are declared as arrays of UINT8, the first value is the number of frames. Declare the next arrays on **SpritePlayer.c**
 ```
