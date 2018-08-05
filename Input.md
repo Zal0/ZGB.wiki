@@ -11,7 +11,7 @@ if(KEY_PRESSED(J_UP)) {
  - Now, to do the full movement, this is how your SpritePlayer.c should look:
 ```
 #pragma bank 2
-#include "SpritePlayer.h"
+#include "main.h"
 UINT8 bank_SPRITE_PLAYER = 2;
 
 #include "Keys.h"
