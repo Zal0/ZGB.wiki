@@ -68,12 +68,12 @@ void InitSprites() {
 ```
  - Similar to what we did with the tiles we need to declare a palette for the sprites in **StateGame.c**. Do this next the background palette declaration
 ```
-#include "..\res\src\player.h"
+#include "../res/src/player.h"
 #include "Palette.h"
 UINT16 bg_palette[] = {PALETTE_FROM_HEADER(tiles)};
 UINT16 sprites_palette[] = {PALETTE_FROM_HEADER(player)};
 ```
-Note we have also included ..\res\src\player.h since that is the file where the palette we want is (we didn't need to do this for the tiles since ..\res\src\tiles.h was already included)
+Note we have also included ../res/src/player.h since that is the file where the palette we want is (we didn't need to do this for the tiles since ../res/src/tiles.h was already included)
  - Finally load the palette for the sprites inside Start_STATE_GAME
  ```
  void Start_STATE_GAME() {
@@ -108,13 +108,13 @@ void InitSprites() {
 ```
  - In **StateGame.c** change the palette for the sprites that we declared in the previous step
 ```
-#include "..\res\src\player.h"
+#include "../res/src/player.h"
 UINT16 sprites_palette[] = {PALETTE_FROM_HEADER(player)};
 ```
 to
 ```
-#include "..\res\src\player.h"
-#include "..\res\src\enemy.h"
+#include "../res/src/player.h"
+#include "../res/src/enemy.h"
 UINT16 sprites_palette[] = {
 	PALETTE_INDEX(player, 0),
 	PALETTE_INDEX(player, 1),
