@@ -1,3 +1,4 @@
+
 Time to add a little bit of action to our game by adding an enemy.
 
 * Open the **Game Boy Tile Designer** and create a new **16x16** Sprite for our enemy (View->Tile Size->16x16). This is what I came up with:
@@ -10,25 +11,15 @@ Time to add a little bit of action to our game by adding an enemy.
 	*	Label: enemy
 	*	From 0 to 1
 
+![enter image description here](https://github.com/Zal0/ZGB/blob/master/doc%20files/5b-enemyExport.PNG?raw=true)
+
+
  Save again
 
-* Create a new file **SpriteEnemy.h** in the include folder with the next content:
-```
-#ifndef SPRITE_ENEMY_H
-#define SPRITE_ENEMY_H
-
-#include "main.h"
-
-DECLARE_SPRITE(SPRITE_ENEMY);
-
-#endif
-```
- the macro **DECLARE_SPRITE** is just a shortcut for including the declaration of Start, Update and Destroy followed by the type of the Sprite (in this case Start_SPRITE_ENEMY, Update_SPRITE_ENEMY and Destroy_SPRITE_ENEMY)
-
-* Create another file **SpriteEnemy.c** inside de src folder with the next content: 
+* Create a new file **SpriteEnemy.c** inside de src folder with the next content: 
 ```
 #pragma bank 2
-#include "SpriteEnemy.h"
+#include "main.h"
 UINT8 bank_SPRITE_ENEMY = 2;
 
 void Start_SPRITE_ENEMY() {
@@ -40,24 +31,15 @@ void Update_SPRITE_ENEMY() {
 void Destroy_SPRITE_ENEMY() {
 }
 ```
-* In **ZGB_Main.h** add the new type for the Sprite
+* In **ZGB_Main.h** add the new type for the Sprite after the SPRITE_PLAYER declaration. We stored it on bank 3, saved as 16x16 and created only 1 frame  so it should look like this
 ```
-typedef enum {
-	SPRITE_PLAYER,
-	SPRITE_ENEMY,
+#define SPRITES \
+_SPRITE_DMG(SPRITE_PLAYER, player, 3, FRAME_16x16, 3)\
+_SPRITE_DMG(SPRITE_ENEMY,  enemy,  3, FRAME_16x16, 1)\
+SPRITE_DEF_END
+```
+(don't forget the backslash at the end of the line!)
 
-	N_SPRITE_TYPES
-} SPRITE_TYPE;
-```
-* In **ZGBMain_Init.c**
-	* Include "SpriteEnemy.h" and "../res/src/enemy.h"
-	* Add its initialization, we stored it on bank 3, saved as 16x16 and created only 1 frame  so it should look like this
-```
-void InitSprites() {
-	...
-	INIT_SPRITE(SPRITE_ENEMY,  enemy,  3, FRAME_16x16, 1);
-}
-```
 * In **StateGame.c** create an instance in 70, 50
 ```
 void Start_STATE_GAME() {
@@ -72,7 +54,7 @@ void Start_STATE_GAME() {
 * Write the next code on **SpriteEnemy.c**
 ```
 #pragma bank 2
-#include "SpriteEnemy.h"
+#include "main.h"
 UINT8 bank_SPRITE_ENEMY = 2;
 
 #include "SpriteManager.h"
