@@ -59,7 +59,7 @@ The process for sprites is very similar to what we did for the tiles
 
 Now in your code:
 
- - Open the file **ZGBMain_b.c** and change the INIT_SPRITE call for your sprite for INIT_SPRITE_COLOR, like this
+ - Open the file **ZGBMain.h** and change the INIT_SPRITE_DMG call for your sprite for INIT_SPRITE_COLOR, like this
 ```
 void InitSprites() {
 	INIT_SPRITE_COLOR(SPRITE_PLAYER, player, 3, FRAME_16x16, 3);
