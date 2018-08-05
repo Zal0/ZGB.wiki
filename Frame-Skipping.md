@@ -32,7 +32,7 @@ and here is the same change on SpriteEnemy.c
 
 ```
 void Update_SPRITE_ENEMY() {
-	struct EnemyInfo* data = THIS->custom_data;
+	struct EnemyInfo* data = (struct EnemyInfo*)THIS->custom_data;
 	if(TranslateSprite(THIS, 0, data->vy << delta_time)) {
 		data->vy = -data->vy;
 	}
