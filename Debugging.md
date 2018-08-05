@@ -1,5 +1,3 @@
-I am not gonna lie to you, the **sdcc** that comes with the gbdk is far from perfect. It has a lot of issues that are hard to deal with ([take a look at this post](http://zalods.blogspot.com.es/2016/12/game-boy-development-tips-and-tricks-iii.html))
-
 The **printf** function that comes with the gbdk is ok for small projects but as your code grows you won't be able to use it (actually if you use ZGB you can't use it because it takes a big part of bank 0 that is also required by printf)
 
 Instead you can use the print functions available on Print.h
