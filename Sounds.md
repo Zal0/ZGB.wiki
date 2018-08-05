@@ -5,7 +5,7 @@ If you want to add sound to your game I recommend downloading the fixed version 
 Pressing A + select will output the current register values, then you just need to call PlayFx with the values you see there. For example you can add this sound when the enemy changes its direction on **SpriteEnemy.c**
 ```
 void Update_SPRITE_ENEMY() {
-	struct EnemyInfo* data = THIS->custom_data;
+	struct EnemyInfo* data = (struct EnemyInfo*)THIS->custom_data;
 	if(TranslateSprite(THIS, 0, data->vy << delta_time)) {
 		data->vy = -data->vy;
 		PlayFx(CHANNEL_4, 4, 0x0c, 0x41, 0x30, 0xc0);
