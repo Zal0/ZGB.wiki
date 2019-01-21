@@ -4,7 +4,7 @@ If you are used to tools like LSDJ, some of the concepts here will be familiar t
 
 ## Complete Workflow
 
-The current music system is based on a [template file](https://github.com/AntonioND/gbt-player/blob/master/legacy_gbdk/gbdk_example/template.mod) in .mod format, that has to be parsed and converted by [mod2gbt](https://github.com/AntonioND/gbt-player/tree/master/mod2gbt), which is included in ZGB. 
+The current music system is based on a [template file](https://github.com/AntonioND/gbt-player/blob/master/legacy_gbdk/gbdk_example/template.mod) in .mod format, that has to be parsed and converted by [mod2gbt](https://github.com/AntonioND/gbt-player/tree/master/mod2gbt), which is included in ZGB. Finally, the data output is played by [gbtplayer](https://github.com/AntonioND/gbt-player).
 
 The most typical workflow is:
 - Open the template file with OpenMPT
