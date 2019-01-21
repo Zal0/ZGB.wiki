@@ -76,8 +76,8 @@ Once you're finished, don't forget to save your work and to name the file proper
 ## Tips and Tricks
 - The template file included has some tuning issues, so don't expect great accuracy from it.
 - You need to have some kind of note on every channel in the first row of the first pattern. If there's nothing, you may get unwanted (and loud) beeps in your game.
-- You can have a new and empty project that can be modified quickly in order to test the tunes before including them in the actual game.
+- You can have a new and empty ZGB project that can be modified quickly in order to test the tunes before including them in the actual game.
 - The first channel is the most versatile for playing certain sound effects, so use the second channel for the most important parts of your tunes. It's OK to lose some background musical elements (chords, echoes, comping, etc.) if a sound effect is being played, but try to keep the main element sounding.
-- The current system lacks some basic Game Boy sound features, like volume envelope, so keep your tunes simple and try to focus on melody and overall.
-- Even if you have previous experience with Amiga tracking, mind that the .mod format used here is extremely limited.
+- The current system lacks some basic Game Boy sound features, like volume envelopes, so keep your tunes simple and try to focus on melody and overall mood.
+- Even if you have previous experience with Amiga tracking, mind that the .mod format used here is extremely limited. Read the docs!
 - The default keymap for OpenMPT may not be the best for you. Try other maps in Setup/Keyboard/Import Keys and browse Program Files/OpenMPT/ExtraKeyMaps. If you use the portable version, there should be a similar path to find the extra keymaps.
