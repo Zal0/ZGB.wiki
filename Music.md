@@ -51,7 +51,7 @@ You'll see that notes are written this way: _G-4 02 .. C40_ This means that:
 - This note will use the second sample of the sample list (named ch12_2.wav)
 - The volume of the playback is 40. 
 
-Every note written should define: the **pitch **itself, what **sample **it triggers and what **command/effect** it uses. "Cxx" is the command for volume settings. You can read a complete list of the available commands / effects in [this document](https://github.com/AntonioND/gbt-player/blob/master/mod2gbt/mod_instructions.txt).
+Every note written should define: the **pitch** itself, what **sample** it triggers and what **command/effect** it uses. "Cxx" is the command for volume settings. You can read a complete list of the available commands / effects in [this document](https://github.com/AntonioND/gbt-player/blob/master/mod2gbt/mod_instructions.txt).
 
 Examine the template mod file and the different patterns (clicking in the pattern order or pressing +/-). Play it and try changing some parameters and notes here and there to experiment by yourself. If you want to begin a tune from scratch, use this option: Edit/Cleanup and check the boxes as following.
 
