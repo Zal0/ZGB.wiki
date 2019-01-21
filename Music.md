@@ -36,26 +36,48 @@ To keep it short: the console has four channels, which means that you can have u
 - **Channel three is the wave channel**, that can play a variety (user defined) of waveforms as an oscillator. Due to the limited system that mod2gbt offers, there's a limited set of pre-defined waveforms. It does not have volume envelope.
 - **Channel four is the noise channel**, that can play a variety of noise colors. It's often used for percussion and sound effects.
 
+mod1.jpg
+
 Open your template file in OpenMPT. You'll see there are four main tabs:
 - **General**: you won't need to change anything here (you can write the title of the track!)
 - **Patterns**: here is where the action takes place. You will see a pattern order and a pattern editing window. Patterns are essentially pages where you write music. You can fill them with your music and sort them as you like.
-- **Samples**: here is where you can test what sounds are available in this music system. If you explore the different sample numbers and press random keys in your qwerty keyboard, you'll notice what kind of sounds you'll have in your palette. We will use these samples to "emulate" the Game Boy sound in OpenMPT, but our beloved handheld console doesn't use them! The console generates its own waveforms using the configuration of our mod file. Notice that the name of each sample, specifies the channels it can be used in! Sample no. 3 is called "ch12_3.wav", which means that you can only use it in channels 1 and 2. Sample no. 27 is named "ch4_12", which means that you can only use it in channel 4.
+- **Samples**: here is where you can test what sounds are available in this music system. If you explore the different sample numbers and press random keys in your QWERTY keyboard, you'll notice what kind of sounds you'll have in your palette. We will use these samples to "emulate" the Game Boy sound in OpenMPT, but our beloved handheld console doesn't use them! The console generates its own waveforms using the configuration of our mod file. Notice that the name of each sample, specifies the channels it can be used in! Sample no. 3 is called "ch12_3.wav", which means that you can only use it in channels 1 and 2. Sample no. 27 is named "ch4_12", which means that you can only use it in channel 4.
 - **Comments**: you won't need to change anything here, but you can see a nifty sample list.
 
-If you hit play (F5) you'll start listening to the demo music. Notice how the playback order is from top to bottom, in a Matrix-style column scroll. Notes that are in the same row will be played at the same time. In the pattern order, you'll see how it scrolls from left to right. When the playback reaches the end, it loops from the first pattern again.
+If you hit play (F5) you'll start listening to the demo music. Notice how the playback order is from top to bottom, in a Matrix-style column scroll. Each of the four columns is a sound channel, and that they are presented in the same order as I explained above. Notes that are in the same row will be played at the same time. In the pattern order, you'll see how it scrolls from left to right. When the playback reaches the end, it loops from the first pattern again.
 
 You'll see that notes are written this way: _G-4 02 .. C40_ This means that:
 - You are playing the G in the fourth octave
 - This note will use the second sample of the sample list (named ch12_2.wav)
 - The volume of the playback is 40. 
 
-Every note written should define: the pitch itself, what sample it triggers and with what command/effect it should sound. "Cxx" is the command for volume settings. You can read a complete list of the available commands / effects in (this document)[https://github.com/AntonioND/gbt-player/blob/master/mod2gbt/mod_instructions.txt].
+Every note written should define: the **pitch **itself, what **sample **it triggers and what **command/effect** it uses. "Cxx" is the command for volume settings. You can read a complete list of the available commands / effects in [this document](https://github.com/AntonioND/gbt-player/blob/master/mod2gbt/mod_instructions.txt).
+
+Examine the template mod file and the different patterns (clicking in the pattern order or pressing +/-). Play it and try changing some parameters and notes here and there to experiment by yourself. If you want to begin a tune from scratch, use this option: Edit/Cleanup and check the boxes as following.
+
+mod2.jpg
+
+You can start writing notes in the columns using your QWERTY keyboard. Use the letter keys to input different pitches and use the arrow keys to scroll through the pattern. You can select, copy, cut and paste using your mouse and shortcuts as in any text editor.
+
+If you add a new pattern (the icon just below "General"), it will be automatically added in the pattern order list. If you want to edit the pattern order, you can use keys such as Insert (to repeat), Del, etc. Check the OpenMPT reference!
+
+## Ideas for a Basic Arrangement
+
+A very useful thing you can do to learn how Game Boy music is written, is toggling on and off the different channels to learn how they sound in an emulator. This will give you an insight and ideas about how the Game Boy music works in terms of arrangement.
+
+Possibilities are endless, but if you think a little bit about what to do with each channel, you can have a nice starting point:
+- Use the **noise channel as percussion**: try to imitate the sound of a hihat or a snare drum with it!
+- Use the **wave channel as bass**: try something repetitive which adds some content to the rhythm created by the noise channel.
+- Use the **second channel as melody**: use this channel to represent the most iconic melodic lines of your song (what you may hear in your head).
+- Use the **first channel as accompaniment**: you will probably use this channel for sound effects too, so in your mod file, use this for complementary melodies and echo effects.
+
+Once you're finished, don't forget to save your work and to name the file properly!
 
 ## Tips and Tricks
 - The template file included has some tuning issues, so don't expect great accuracy from it.
-- You can have a new and empty project that can be modified quickly in order to test the tunes in an emulator.
+- You need to have some kind of note on every channel in the first row of the first pattern. If there's nothing, you may get unwanted (and loud) beeps in your game.
+- You can have a new and empty project that can be modified quickly in order to test the tunes before including them in the actual game.
 - The first channel is the most versatile for playing certain sound effects, so use the second channel for the most important parts of your tunes. It's OK to lose some background musical elements (chords, echoes, comping, etc.) if a sound effect is being played, but try to keep the main element sounding.
 - The current system lacks some basic Game Boy sound features, like volume envelope, so keep your tunes simple and try to focus on melody and overall.
 - Even if you have previous experience with Amiga tracking, mind that the .mod format used here is extremely limited.
 - The default keymap for OpenMPT may not be the best for you. Try other maps in Setup/Keyboard/Import Keys and browse Program Files/OpenMPT/ExtraKeyMaps. If you use the portable version, there should be a similar path to find the extra keymaps.
-- A very useful thing you can do to learn how Game Boy music is written, is toggling on and off the different channels to learn how they sound in an emulator. This will give you an insight and ideas about how the Game Boy music works in terms of arrangement.
