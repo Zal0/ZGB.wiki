@@ -25,11 +25,13 @@ void Start_STATE_GAME() {
 
 **Writing your own Game Boy Music**
 
-Writing music is a skill that can take a lifetime to learn and develop, so this is just a very basic guide for you to get started. If you don't know anything about music tracking or music in general, this short guide is for you. You should read [the OpenMPT manual](https://wiki.openmpt.org/Main_Page) to get to know the basics of this software. If you want to read more in-depth about music tracking, you should give [The Tracker's Handbook](https://resources.openmpt.org/tracker_handbook/handbook.htm) a try, which is an old classic reference. 
+Writing music is a skill that can take a lifetime to learn and develop, so this is just a very basic guide for you to get started. If you don't know anything about music tracking or music in general, this short guide is for you. 
+
+You should read [the OpenMPT manual](https://wiki.openmpt.org/Main_Page) to get to know the basics of this software. If you want to read more in-depth about music tracking, you should give [The Tracker's Handbook](https://resources.openmpt.org/tracker_handbook/handbook.htm) a try, which is an old classic reference. 
 
 The first thing you need if you want to write music for the Game Boy is to know [a little bit about its sound hardware](http://gbdev.gg8.se/wiki/articles/Gameboy_sound_hardware). 
 
-To keep it short: you have four channels, which means that you can have four _things_ sounding at the same time. Those _things_ are usually notes or sound effects. If you are used to MIDI sequencing, mind that Game Boy channels are monophonic, unlike MIDI channels.
+To keep it short: the console has four channels, which means that you can have up to four _things_ sounding at the same time. Those _things_ are usually notes or sound effects. If you are used to MIDI sequencing, mind that Game Boy channels are monophonic, unlike MIDI channels.
 - Channels one and two provide pulse waves, which are very rich harmonically speaking. They both have four duty cycles, which are four different "flavors" of the pulse wave. The first channel has an extra feature: the frequency sweep, which allows to modify its frequency up or down (nice for vibrato or glissando effects).
 - Channel three is the wave channel, that can play a variety (user defined) of waveforms as an oscillator. Due to the limited system that mod2gbt offers, there's a limited set of pre-defined waveforms. It does not have volume envelope.
 - Channel four is the noise channel, that can play a variety of noise colors. It's often used for percussion and sound effects.
