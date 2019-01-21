@@ -25,7 +25,7 @@ void Start_STATE_GAME() {
 
 ## Writing your own Game Boy Music
 
-Writing music is a skill that can take a lifetime to learn and develop, so this is just a very basic guide for you to get started. If you don't know anything about music tracking or music in general, this short guide is for you. 
+Writing music is a skill that can take a lifetime to learn and develop, so this is just a very basic guide for you to get started. If you don't know anything about music tracking or music in general, this is going to be hard! 
 
 You should read [the OpenMPT manual](https://wiki.openmpt.org/Main_Page) to get to know the basics of this software. If you want to read more in-depth about music tracking, you should give [The Tracker's Handbook](https://resources.openmpt.org/tracker_handbook/handbook.htm) a try, which is an old classic reference. 
 
