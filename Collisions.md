@@ -10,7 +10,7 @@ InitScroll(mapWidth, mapHeight, map, collision_tiles, 0, 3);
 ```
 * Now if you want the scroll to manage collisions with your sprite you need to use the function **TranslateSprite** instead of directly updating the x and y coordinates of the sprite. Here is how the Update method should look like now:
 ```
-void Update_SPRITE_PLAYER() {
+void Update_SpritePlayer() {
 	if(KEY_PRESSED(J_UP)) {
 		TranslateSprite(THIS, 0, -1);
 		SetSpriteAnim(THIS, anim_walk, 15);
@@ -38,7 +38,7 @@ void Update_SPRITE_PLAYER() {
  
  this can be fixed by adjusting the **collider** of the Sprite on the Start method. The collider of an Sprite is defined by an rectangle declared using **coll_x, coll_y, coll_w and coll_h** These values worked for me:
 ```
-void Start_SPRITE_PLAYER() {
+void Start_SpritePlayer() {
 	THIS->coll_x = 2;
 	THIS->coll_y = 0;
 	THIS->coll_w = 12;
