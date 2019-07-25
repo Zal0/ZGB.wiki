@@ -10,17 +10,15 @@ if(KEY_PRESSED(J_UP)) {
  - Compile and you should see your sprite moving upwards when pressing the up button
  - Now, to do the full movement, this is how your SpritePlayer.c should look:
 ```
-#pragma bank 2
-#include "main.h"
-UINT8 bank_SPRITE_PLAYER = 2;
+#include "Banks/SetBank2.h"
 
 #include "Keys.h"
 #include "SpriteManager.h"
 
-void Start_SPRITE_PLAYER() {
+void Start_SpritePlayer() {
 }
 
-void Update_SPRITE_PLAYER() {
+void Update_SpritePlayer() {
 	if(KEY_PRESSED(J_UP)) {
 		THIS->y --;
 	} 
@@ -35,6 +33,6 @@ void Update_SPRITE_PLAYER() {
 	}
 }
 
-void Destroy_SPRITE_PLAYER() {
+void Destroy_SpritePlayer() {
 }
 ```
