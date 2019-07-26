@@ -16,7 +16,7 @@ extern UINT8* game_mod_Data[];
 ```
 - At the end of the Start method of **StateGame.c** call **PlayMusic**
 ```
-void Start_STATE_GAME() {
+void Start_StateGame() {
 	...
 	PlayMusic(game_mod_Data, 3, 1);
 }
