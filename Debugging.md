@@ -20,7 +20,7 @@ If you want to debug the position of the SpritePlayer here is what you should do
 
 ...
 
-void Start_STATE_GAME() {
+void Start_StateGame() {
 	...
 	INIT_CONSOLE(font, 3, 2);
 }
@@ -32,7 +32,7 @@ void Start_STATE_GAME() {
 
 ...
 
-void Update_SPRITE_PLAYER() {
+void Update_SpritePlayer() {
 	...
 	DPRINT_POS(0, 0);
 	DPrintf("x:%d y:%d  ", THIS->x, THIS->y);
