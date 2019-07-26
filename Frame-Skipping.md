@@ -6,7 +6,7 @@ If you add too many enemies on your map you might notice a big slowdown that at 
 You can use this var to multiply the current amount of movement of your sprites (x <<  0 is the same as multiplying by 1 and x << 1 is the same as multiplying by 2). This is how your update method should look like on your SpritePlayer.c
 
 ```
-void Update_SPRITE_PLAYER() {
+void Update_SpritePlayer() {
 	...
 	if(KEY_PRESSED(J_UP)) {
 		TranslateSprite(THIS, 0, -1 << delta_time);
@@ -31,7 +31,7 @@ void Update_SPRITE_PLAYER() {
 and here is the same change on SpriteEnemy.c
 
 ```
-void Update_SPRITE_ENEMY() {
+void Update_SpriteEnemy() {
 	struct EnemyInfo* data = (struct EnemyInfo*)THIS->custom_data;
 	if(TranslateSprite(THIS, 0, data->vy << delta_time)) {
 		data->vy = -data->vy;
