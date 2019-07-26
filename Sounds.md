@@ -7,7 +7,7 @@ Pressing A + select will output the current register values, then you just need 
 
 If you don't have music on your game then you need to init register 5 (take a look [here](http://gbdev.gg8.se/wiki/articles/Sound_tutorial)). Usually adding the next lines at the end of your mehod Start_STATE_GAME in StateGame.c will work for you
 ```
-void Start_STATE_GAME() {
+void Start_StateGame() {
 	...
 	
 	NR52_REG = 0x80; //Enables sound, you should always setup this first
@@ -20,7 +20,7 @@ You can add this sound when the enemy changes its direction on **SpriteEnemy.c**
 ```
 #include "Sound.h"
 ...
-void Update_SPRITE_ENEMY() {
+void Update_SpriteEnemy() {
 	struct EnemyInfo* data = (struct EnemyInfo*)THIS->custom_data;
 	if(TranslateSprite(THIS, 0, data->vy << delta_time)) {
 		data->vy = -data->vy;
@@ -32,13 +32,13 @@ and this one when an enemy kills the player on **SpritePlayer.c**
 ```
 #include "Sound.h"
 ...
-void Update_SPRITE_PLAYER() {
+void Update_SpritePlayer() {
 	...
 	SPRITEMANAGER_ITERATE(i, spr) {
-		if(spr->type == SPRITE_ENEMY) {
+		if(spr->type == SpriteEnemy) {
 			if(CheckCollision(THIS, spr)) {
 				PlayFx(CHANNEL_1, 10, 0x4f, 0xc7, 0xf3, 0x73, 0x86);
-				SetState(STATE_GAME);
+				SetState(StateGame);
 			}
 		}
 	}
