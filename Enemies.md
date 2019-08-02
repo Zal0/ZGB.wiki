@@ -73,7 +73,7 @@ void Destroy_SpriteEnemy() {
 #include "ZGBMain.h"
 ...
 
-void Update_SPRITE_PLAYER() {
+void Update_SpritePlayer() {
 	UINT8 i;
 	struct Sprite* spr;
 	...
