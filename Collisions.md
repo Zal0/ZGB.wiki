@@ -4,9 +4,9 @@ Right now if you move the player you'll see it can go throught walls (also going
 ```
 UINT8 collision_tiles[] = {1, 0};
 ```
-* This list is the 4th paramater passed to the **InitScroll** function on the Start method of **StateGame**. Right now it is set to 0 (null), change it into this:
+* This list is the 2nd paramater passed to the **InitScroll** function on the Start method of **StateGame**. Right now it is set to 0 (null), change it into this:
 ```
-InitScroll(mapWidth, mapHeight, map, collision_tiles, 0, 3);
+InitScroll(&map, collision_tiles, 0);
 ```
 * Now if you want the scroll to manage collisions with your sprite you need to use the function **TranslateSprite** instead of directly updating the x and y coordinates of the sprite. Here is how the Update method should look like now:
 ```
