@@ -3,7 +3,7 @@ Before you start coding anything it is important that you understand what States
  * **States**: you can think of States as the current main loop of your program (they are similar to Scenes in Unity3d). There can only be one of them running at a time and everytime you change from one to another all resources are discarded. Every declared State must contain 2 functions:
 	 - ***Start***: that handles the initialization of the State. Here is where you should load all the resources you are going to need and perform all variables initialization
 	 - ***Uptate***: called one per frame, for global interactions
- * **Sprites**: these are the objects that you see moving on screen (like GameObjects in Unity). Right now only 8x16 and 16x16 sprites are supported and  no matter the size you cannot have more than 20 sprites at a time or the rom will crash. Every declared Sprite must contain 3 functions:
+ * **Sprites**: these are the objects that you see moving on screen (like GameObjects in Unity). 8x16, 16x16 ans 32x32 sprites are supported and  no matter the size you cannot have more than 20 sprites at a time or the rom will crash. Every declared Sprite must contain 3 functions:
 	 * ***Start***: that handles the initialiation of the Sprite. It is called inmediatelly after the Sprite is created
 	 * ***Update***: called one per frame
 	 * ***Destroy***: called before deleting and Sprite
