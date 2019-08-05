@@ -4,12 +4,6 @@ The good news is that you don't have to worry much about bank swapping since ZGB
 
 Bank management is managed in ZGB in 2 different ways
 - **Setting the bank on the filename**: if you name your file [filename].[bank].c that will be compiled into the [bank] specified. All your maps, tiles and music should use this convention (eg: player.b3.c will be compiled into bank 3)
-- **Setting the bank using #pragma bank [bank]**: this is the standard way sdcc handles banks. You should use this in all your code files. Also for States and Sprites you need to declare an extra var so the engine will know where it has been placed (And it will swap banks before calling start, update or destroy automatically). The first 3 lines of your States and Sprites should look like:
-```
-#pragma bank 2
-#include "StateGame.h"
-UINT8 bank_STATE_GAME = 2;
-```
- having both declarations together will make things easier when moving parts of your code from one bank to another. 
+- **Setting the bank using #pragma bank [bank]**: this is the standard way sdcc handles banks. You should use this in all your code files. For States and Sprites you just need to include "Banks/SetBankX.h" where X is the bank where you want that piece of code to be stored into. This include will declare an extra var so the engine will know where it has been placed (And it will swap banks before calling start, update or destroy automatically). 
 
 As a suggestion start placing all your code files into bank 2 and all your resources into bank 3. When you run out of space you can increase the number of banks in the Makefile of your project (also remember the number of banks must be a power of 4: 4, 8, 16, 32...)
