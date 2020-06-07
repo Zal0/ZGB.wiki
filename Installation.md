@@ -2,7 +2,7 @@
 ------------------------------------------------------------------------
 
  - [***ZGB repo***](https://github.com/Zal0/ZGB)
- - [***Env package***](https://github.com/Zal0/ZGB/releases/download/v2020.2/env.zip) (In case the link is broken or if you want to manually download it, take a look at this [link](https://github.com/Zal0/ZGB/wiki/Manually-downloading-the-env-package))
+ - [***Env package***](https://github.com/Zal0/ZGB/releases/latest/download/env.zip) (In case the link is broken or if you want to manually download it, take a look at this [link](https://github.com/Zal0/ZGB/wiki/Manually-downloading-the-env-package))
 
 2.Install the env package
 ------------------------------------------------------------------------
