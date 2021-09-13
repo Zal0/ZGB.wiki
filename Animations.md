@@ -7,13 +7,13 @@ Let's make our Sprite animate when walking
  - Save your file (do not export! ZGB will take care of this stuff now)
  - If you Build the project now you should see the new Sprite instead of the Game Boy
  - Animations are declared as arrays of UINT8, the first value is the number of frames. Declare the next arrays on **SpritePlayer.c**
-```
+```C
 const UINT8 anim_idle[] = {1, 0}; //The first number indicates the number of frames
 const UINT8 anim_walk[] = {2, 1, 2};
 ```
  - And now you can animate your character like this:
-```
-void Update_SpritePlayer() {
+```C
+void UPDATE() {
 	if(KEY_PRESSED(J_UP)) {
 		THIS->y --;
 		SetSpriteAnim(THIS, anim_walk, 15);

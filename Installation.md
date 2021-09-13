@@ -1,13 +1,8 @@
-1.Download the latest [release](https://github.com/Zal0/ZGB/releases)
-------------------------------------------------------------------------
+Follow the next steps
 
-2.Create the next environment vars
-------------------------------------
- - **ZGB_PATH** pointing to the common folder of ZGB eg: c:/ZGB/common 
+* Download the latest [release](https://github.com/Zal0/ZGB/releases)
 
-[This might help you](https://www.computerhope.com/issues/ch000549.htm)
+* Run install.bat (this will create a new environment var ZGB_PATH pointing to %ZGB%/common)
 
-3.Visual Studio (optional)
-------------------------------------
-The [ZGB-template](https://github.com/Zal0/ZGB-template) already includes a solution customized for visual studio
- - [***Microsoft Visual Studio Community Edition***](https://www.visualstudio.com/downloads/)
+* (**Optional**) Download [***Microsoft Visual Studio Community Edition***](https://www.visualstudio.com/downloads/) 
+The [ZGB-template](https://github.com/Zal0/ZGB-template) comes with a solution customized for visual studio

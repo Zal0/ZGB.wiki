@@ -1,9 +1,16 @@
-It is very important that you understand the concept of banks. ZGB together with GBDK is taking most of the space in bank0 and gbt-player is using most of the space in bank1. That means you will have to put your code on bank 2 and further, and that you will have to use banks, whether you like it or not. Check the point 3 of my post [Game Boy Development Tips and Tricks (I)](http://zalods.blogspot.com.es/2016/07/game-boy-development-tips-and-tricks-i.html) for more info.
+It is very important that you understand the concept of banks. Check the point 3 of my post [Game Boy Development Tips and Tricks (I)](http://zalods.blogspot.com.es/2016/07/game-boy-development-tips-and-tricks-i.html) for more info.
 
 The good news is that you don't have to worry much about bank swapping since ZGB will take care of it in most situations (before calling start, update or destroy).
 
-Bank management is managed in ZGB in 2 different ways
-- **Setting the bank on the filename**: if you name your file [filename].[bank].c that will be compiled into the [bank] specified. All your maps, tiles and music should use this convention (eg: player.b3.c will be compiled into bank 3)
-- **Setting the bank using #pragma bank [bank]**: this is the standard way sdcc handles banks. You should use this in all your code files. For States and Sprites you just need to include "Banks/SetBankX.h" where X is the bank where you want that piece of code to be stored into. This include will declare an extra var so the engine will know where it has been placed (And it will swap banks before calling start, update or destroy automatically). 
-
-As a suggestion start placing all your code files into bank 2 and all your resources into bank 3. When you run out of space you can increase the number of banks in the Makefile of your project (also remember the number of banks must be a power of 4: 4, 8, 16, 32...)
+ZGB used bankpack from GBDK-2020 so you don't need to worry about where to place your code or resources. Just make sure that:
+- **_#include "Banks/SetAutoBank.h"_** is added at the beggining of your States and Sprites
+- If you need to call an sprite function from another sprite make sure that you addd the work **BANKED** at the end of its declaration
+```C
+void HitMe();        //WRONG!!
+void HitMe() BANKED; //RIGHT!
+```
+- Check the png created in the Debug/Release folder to get an overview of your banks usage. For a more detailed information you can use [RomUsage](https://github.com/bbbbbr/romusage)
+- Increase N_BANKS (must be a power of two: 2, 4, 8, 16...) in your makefile If you run out of rom space. You will receive a message like this
+```
+2>EXEC : error : size of the buffer is too small.
+```

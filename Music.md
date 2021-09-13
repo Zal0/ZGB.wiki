@@ -11,12 +11,12 @@ The most typical workflow is:
 - Modify it and save it with a different name. Don't forget to include in what bank the music should be (level1.b3.mod for example).
 - Copy or move it to the res/music folder of your project
 - In StateGame.c declare a extern UINT8* array named [filename]_mod_Data. For example, if your file is named game.mod then you should declare it like this
-```
+```C
 extern UINT8* game_mod_Data[];
 ```
 - At the end of the Start method of **StateGame.c** call **PlayMusic**
-```
-void Start_StateGame() {
+```C
+void START() {
 	...
 	PlayMusic(game_mod_Data, 3, 1);
 }

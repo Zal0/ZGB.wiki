@@ -14,25 +14,25 @@ Instead you can use the print functions available on Print.h
 If you want to debug the position of the SpritePlayer here is what you should do: 
 
 - On StateGame.c:
-```
+```C
 #include "Print.h"
-#include "../res/src/font.h"
+IMPORT_TILES(font);
 
 ...
 
-void Start_StateGame() {
+void START() {
 	...
 	INIT_CONSOLE(font, 3, 2);
 }
 ```
 
 - On SpritePlayer.c
-```
+```C
 #include "Print.h"
 
 ...
 
-void Update_SpritePlayer() {
+void UPDATE() {
 	...
 	DPRINT_POS(0, 0);
 	DPrintf("x:%d y:%d  ", THIS->x, THIS->y);
