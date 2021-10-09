@@ -1,6 +1,6 @@
 Let's now focus on the creation of our game level. 
 
-- Open the file **res/map.b3.bgm** with the **Game Boy Map Builder** and create your stage. This is how mine looks like
+- Open the file **res/map.bgm** with the **Game Boy Map Builder** and create your stage. This is how mine looks like
 
  ![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/master/doc%20files/6-map.PNG)
 
@@ -31,13 +31,13 @@ UINT8 GetTileReplacement(UINT8* tile_ptr, UINT8* tile) {
 	- It must assign on tile the tile index that should go in the background (usually the same that was passed on tile_ptr except when spawning an enemy)
 	- This default function will spawn and enemy of type 0 when the tile is 255, and enemy of type 1 when the tile is 254, and enemy of type 2 when the tile is 253... and so on
 
-- Open the **tiles.b3.bgr** with the **Game Boy Tile Designer** and go to View->Tile Count and set that to 255. Now **edit the tile 254** that corresponds to the sprite of type 1 (SPRITE_ENEMY) and create a thumbnail of the enemy
+- Open the **tiles.bgr** with the **Game Boy Tile Designer** and go to View->Tile Count and set that to 255. Now **edit the tile 254** that corresponds to the sprite of type 1 (SPRITE_ENEMY) and create a thumbnail of the enemy
 
  ![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/master/doc%20files/7-thumb.PNG)
 
  Save it.
 
-- Open the **res/map.b3.bgm** again and scroll down the list of tiles. You should see the thumbnail on the tile 254. Put it on some places of your map
+- Open the **res/map.bgm** again and scroll down the list of tiles. You should see the thumbnail on the tile 254. Put it on some places of your map
 
  ![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/master/doc%20files/8-mapenemies.PNG)
 

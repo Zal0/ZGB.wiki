@@ -11,7 +11,7 @@ The current music system is based on a [template file](https://github.com/Antoni
 
 The most typical workflow is:
 - Open the template file with OpenMPT
-- Modify it and save it with a different name. Don't forget to include in what bank the music should be (level1.b3.mod for example).
+- Modify it and save it with a different name. Don't forget to include in what bank the music should be (level1.mod for example).
 - Copy or move it to the res/music folder of your project
 - In StateGame.c declare a extern UINT8* array named [filename]_mod_Data. For example, if your file is named game.mod then you should declare it like this
 ```C
