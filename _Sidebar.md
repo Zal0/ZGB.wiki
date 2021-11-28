@@ -1,5 +1,4 @@
- 1. [Resource Guidelines](https://github.com/Zal0/ZGB/wiki/Resource-guidelines)
- 2. [Tutorial](https://github.com/Zal0/ZGB/wiki/Tutorial)
+ 1. [Tutorial](https://github.com/Zal0/ZGB/wiki/Tutorial)
 	 1. [Creating a new Project](https://github.com/Zal0/ZGB/wiki/Creating-a-New-Project)
 	 2. [Input](https://github.com/Zal0/ZGB/wiki/Input)
 	 3. [Animations](https://github.com/Zal0/ZGB/wiki/Animations)
@@ -11,4 +10,4 @@
 	 9. [Sounds](https://github.com/Zal0/ZGB/wiki/Sounds)
 	 10. [Debugging](https://github.com/Zal0/ZGB/wiki/Debugging)
 	 11. [Game Boy Color](https://github.com/Zal0/ZGB/wiki/Game-Boy-Color)
-3. [Made with ZGB](https://github.com/Zal0/ZGB/wiki/Made-with-ZGB)
+2. [Made with ZGB](https://github.com/Zal0/ZGB/wiki/Made-with-ZGB)
