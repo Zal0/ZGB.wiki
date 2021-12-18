@@ -5,7 +5,7 @@ Time to add a little bit of action to our game by adding an enemy.
 
  ![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/master/doc%20files/5-enemy.PNG)
 
- Save the file into the res/ folder as enemy.gbr (the b3 before the gbr extension indicates that we want to save this sprite on bank 3, notice how all the resources in the template are also stored in bank3 by default)
+ Save the file into the res/sprites folder as enemy.gbr
 
 * Create a new file **SpriteEnemy.c** inside de src folder with the next content: 
 ```C
