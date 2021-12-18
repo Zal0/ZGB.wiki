@@ -1,5 +1,8 @@
 
-> NOTE: This tutorial is for gbt-player. Some of the concepts here can be applied to hUGETracker too, only it comes with its own tracker so you don't need OpenMPT or any other external software. You can select which driver you want for your game in the Makefile
+> NOTE: This tutorial is for gbt-player. Some of the concepts here can be applied to hUGETracker too, only it comes with its own tracker so you don't need OpenMPT or any other external software. You can select which driver you want for your game in the Makefile. For this tutorial you need to make sure that the MUSIC_PLAYER is declared like this:
+```C
+MUSIC_PLAYER = GBT_PLAYER
+```
 
 If you want to write your own music for your games, you will need an additional music tracking software. The most compatible and versatile music tracking software for Windows is [OpenMPT](https://openmpt.org/), but there are many others. Any of them will do it as long as the software can handle .mod files, which is a classic Amiga music format.
 
@@ -11,10 +14,11 @@ The current music system is based on a [template file](https://github.com/Antoni
 
 The most typical workflow is:
 - Open the template file with OpenMPT
-- Modify it and save it with a different name. Don't forget to include in what bank the music should be (level1.mod for example).
+- Modify it and save it with a different name.
 - Copy or move it to the res/music folder of your project
-- In StateGame.c declare a extern UINT8* array named [filename]_mod_Data. For example, if your file is named game.mod then you should declare it like this
+- In StateGame.c include Music.h and declare a extern UINT8* array named [filename]_mod_Data. For example, if your file is named game.mod then you should declare it like this
 ```C
+#include "Music.h"
 DECLARE_MUSIC(<filename_without_extension>);
 ```
 - At the end of the Start method of **StateGame.c** call **PlayMusic**
