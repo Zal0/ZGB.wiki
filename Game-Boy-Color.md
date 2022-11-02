@@ -45,4 +45,12 @@ Just remembet that the maximum number of palettes supported by Game Boy Color is
 
 ![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/master/doc%20files/enemyColored.bmp)
 
+**Adding color to the HUD**
+
+Similar to what you do with the tiles you can either add a new palette for the hud tiles or share it with the background. Since there are 8 paletters for maps too this time it's probably better to create a new one
+
+![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/develop/doc%20files/hud_palette.png)
+
+![enter image description here](https://raw.githubusercontent.com/Zal0/ZGB/develop/doc%20files/hud_ingame_palette.png)
+
 Note: this new build created for the Game Boy Color will also work on the classic Game Boy (but it will run a bit slower than if you create it for the Game Boy specifically)
